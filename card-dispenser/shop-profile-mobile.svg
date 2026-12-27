@@ -121,75 +121,19 @@
 </clipPath>
 <g clip-path="url(#Htruescreen)">
 <rect x="-134" y="-298" width="238" height="141" rx="0" fill="#7eceff" stroke="none" stroke-width="0"/>
-<circle cx="-14" cy="-190" r="86" fill="#ffe47c" stroke="none" stroke-width="0"/>
-<g transform="translate(-112 -299) rotate(0) scale(0.444)">
-<!-- Backwards cap, headphones and windbreaker -->
-<g transform="translate(0 6)" stroke="#132747" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
-  <!-- hood and jacket -->
-  <path fill="#252959" d="M28 445Q42 371 116 342L309 315Q435 326 479 452Z"/>
-  <path fill="#27729a" d="M319 333Q393 312 452 400L414 376L438 419L375 397L367 446H270Z"/>
-  <path fill="#285980" d="M27 445Q46 368 121 344L153 442Z"/>
-  <path fill="#101426" d="M55 434L86 394L79 432M356 405L385 391L373 438H314"/>
-  <path fill="#ffc329" d="M125 330Q76 301 93 282Q132 258 206 281L308 260Q369 255 406 297Q431 337 369 365L338 367L277 449H152L117 378Z"/>
-  <path fill="#ed8b18" d="M228 345L322 282Q373 288 382 315Q376 336 303 352L259 387Z"/>
-  <path fill="#ffad78" d="M151 281H277L270 338L210 387L155 341Z"/>
-  <path fill="#ce624d" stroke="none" d="M155 290L268 286L261 331L189 366L159 339Z"/>
-  <path fill="#ffd958" d="M91 291Q63 305 94 349L125 393L150 437H230L180 347Q111 332 91 291Z"/>
-  <path fill="#f09724" stroke="none" d="M131 353L176 357L210 413L156 380Z"/>
-  <path fill="#ffd553" d="M212 375Q266 325 358 325L326 367L273 439H210Z"/>
-  <path fill="none" d="M110 342L157 365M249 383L315 354"/>
-  <path fill="#153956" d="M85 352L122 364L141 395L160 399L183 439H103ZM253 440L274 396L303 385L318 355L390 339L355 445Z"/>
-  <path fill="#20526d" stroke="none" d="M288 404L311 393L326 365L377 350L334 386L349 388L302 418Z"/>
-  <g fill="none" stroke-width="14">
-<path d="M174 382L182 435M251 366L230 435"/>
-</g>
-  <path fill="none" stroke="#fff" stroke-width="5" d="M174 382L182 435M251 366L230 435"/>
-  <g transform="rotate(8 225 190)">
-    <!-- cap brim -->
-    <path fill="#1538bf" d="M326 138Q475 174 447 205Q429 225 348 215L290 191Z"/>
-    <path fill="#0f1735" d="M323 178Q437 183 447 205Q430 227 329 213Z"/>
-
-    <path fill="#252039" d="M71 220Q48 203 54 163L66 101L320 77L356 170L350 253L367 269L345 266L357 289L331 285L330 302L310 290L300 312L265 291L91 266Z"/>
-    <path fill="#ffbd90" d="M73 182Q66 209 78 232Q66 277 115 302Q156 327 206 322Q267 315 298 274Q339 265 327 224Q319 205 290 210L285 146L90 125Z"/>
-    <path fill="#ffdbb8" stroke="none" d="M89 168L235 165L274 231Q291 267 257 293Q193 340 118 299Q74 277 87 231Q76 195 89 168Z"/>
-    <path fill="#fb9e77" stroke="none" d="M78 188L83 135L288 156L291 237L261 218L239 176L242 206L181 167L182 195L145 161L106 193L105 172Z"/>
-    <!-- fringe -->
-    <path fill="#252039" d="M67 195Q85 188 108 147L103 178Q119 173 137 140Q148 170 179 179L170 151Q188 175 231 186L217 157Q249 176 263 209L271 198L283 233L313 206L280 96L78 103Z"/>
-    <path fill="#393555" stroke="none" d="M93 154L118 114L111 144L137 121L131 143L177 127L206 159L211 142L240 158L213 119L87 115Z"/>
-    <circle cx="308" cy="240" r="33" fill="#ffd0a5" stroke="#142b50" stroke-width="6"/>
-<path d="M294 240Q316 220 320 241" fill="none" stroke="#f58b67" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M288 256Q292 217 274 188L311 183L301 218Z" fill="#252039" stroke="#142b50" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-    <path fill="none" stroke-width="6" d="M105 199Q116 189 133 191M191 197Q211 189 229 200"/>
-    <ellipse cx="120" cy="228" rx="13" ry="22" fill="#121327" stroke="none"/>
-    <ellipse cx="209" cy="230" rx="14" ry="23" fill="#121327" stroke="none"/>
-    <g fill="#fff" stroke="none">
-<circle cx="116" cy="219" r="5"/>
-<circle cx="205" cy="220" r="5.5"/>
-<circle cx="124" cy="240" r="2.5"/>
-<circle cx="213" cy="242" r="3"/>
-</g>
-    <g fill="#ff8c71" stroke="none">
-<ellipse cx="101" cy="264" rx="16" ry="9"/>
-<ellipse cx="237" cy="265" rx="24" ry="12"/>
-</g>
-    <path fill="none" stroke="#d95751" stroke-width="3" d="M94 267L98 260M103 267L107 260M225 269L230 261M235 269L240 261M245 269L250 261"/>
-    <path fill="none" stroke="#ee8b62" stroke-width="4" d="M155 248L151 253L156 254"/>
-    <path fill="#7b282f" stroke-width="5" d="M144 272Q169 278 194 264Q189 289 171 290Q154 292 144 272Z"/>
-    <path fill="#ff867f" stroke="none" d="M155 282Q170 274 183 282Q170 294 155 282Z"/>
-    <!-- blue cap -->
-    <path fill="#2866ca" d="M50 157Q44 83 104 41Q148 10 219 14Q302 14 347 71Q377 110 363 182Q316 143 226 130Q125 113 50 157Z"/>
-    <path fill="#174589" stroke="none" d="M211 18Q268 51 257 132L322 147L362 170Q377 27 211 18Z"/>
-    <path fill="#548fff" stroke="none" d="M58 138Q69 56 161 28Q153 32 138 50L185 31Q157 45 142 70L134 57L96 99L98 80Z"/>
-    <path fill="none" stroke="#141e68" stroke-width="4" d="M214 18Q250 40 249 129M209 17Q134 28 119 102"/>
-    <rect x="186" y="7" width="37" height="13" rx="6" fill="#446bff" stroke-width="5"/>
-    <path fill="#101328" d="M85 130Q84 71 144 69Q202 67 202 121Z"/>
-    <path fill="#343551" stroke="none" d="M102 105Q107 78 146 75L127 93L147 84L138 106Z"/>
-    <path fill="#387eed" d="M53 134Q164 88 321 143L310 167Q181 116 50 158Z"/>
-    <path fill="none" stroke="#162364" stroke-width="4" d="M92 123L91 145M205 118L203 140"/>
-    <path stroke="#091338" stroke-width="6" stroke-dasharray=".1 14" d="M112 130Q145 123 192 128" fill="none"/>
-    <path fill="#ffcd38" stroke="none" d="M229 124L244 128L235 142L220 139ZM249 129L259 132L250 146L240 144Z"/>
-    </g>
-</g>
+<!-- Gift cards on the dispenser screen -->
+<g transform="translate(-15 -226)" stroke="#073c45" stroke-width="4" stroke-linejoin="round">
+  <g transform="translate(15 -11) rotate(13)">
+    <rect x="-61" y="-37" width="122" height="74" rx="10" fill="#ff9185"/>
+    <path d="M-60 -18H60" stroke-width="9"/>
+  </g>
+  <g transform="translate(-8 7) rotate(-10)">
+    <rect x="-65" y="-40" width="130" height="80" rx="11" fill="#ffce43"/>
+    <path d="M-64 -7H64V7H-64ZM-36 -39H-21V39H-36Z" fill="#ff6851" stroke-width="3"/>
+    <path d="M-29 0C-68 -3 -50 -36 -37 -18Q-31 -11 -29 0ZM-28 0C-26 -31 -3 -29 -6 -14Q-8 -4 -28 0Z" fill="#ff725e" stroke-width="3.5"/>
+    <circle cx="-28" cy="0" r="7" fill="#fff7d6" stroke-width="3"/>
+    <path d="M6 23H45" stroke-linecap="round" stroke-width="5"/>
+  </g>
 </g>
 <g transform="translate(-109 -208) rotate(0) scale(0.53)">
 <path d="M0 -30Q5 -5 29 0Q5 5 0 30Q-5 5 -29 0Q-5 -5 0 -30Z" fill="#fff7d6" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
