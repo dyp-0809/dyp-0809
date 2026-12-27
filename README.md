@@ -1,6 +1,6 @@
 <p><picture>
-  <source media="(max-width: 850px)" srcset="https://cdn.jsdelivr.net/gh/dyp-0809/dyp-0809@9cb7e8d/card-dispenser/shop-profile-mobile.svg">
-  <img src="https://cdn.jsdelivr.net/gh/dyp-0809/dyp-0809@9cb7e8d/card-dispenser/shop-profile.svg" alt="南北 Nanbei · Agent 开发、工具教程与南北 AI 店铺" width="100%">
+  <source media="(max-width: 850px)" srcset="https://cdn.jsdelivr.net/gh/dyp-0809/dyp-0809@c986c41/card-dispenser/shop-profile-mobile.svg">
+  <img src="https://cdn.jsdelivr.net/gh/dyp-0809/dyp-0809@c986c41/card-dispenser/shop-profile.svg" alt="南北 Nanbei · Agent 开发、工具教程与南北 AI 店铺" width="100%">
 </picture></p>
 
 你好，我是**南北**。我做 AI Agent 开发，写工具教程，也经营南北 AI 店铺。
