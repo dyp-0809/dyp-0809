@@ -1,37 +1,44 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="./shop-profile-mobile.svg">
+<p><picture>
+  <source media="(max-width: 700px)" srcset="./shop-profile-mobile.svg">
   <img src="./shop-profile.svg" alt="南北 Nanbei · Agent 开发、工具教程与南北 AI 店铺" width="100%">
-</picture>
+</picture></p>
 
-| 店铺 | 推荐入口 | 其他入口 |
-| --- | --- | --- |
-| 主店 | **[www.nanbeiai.cc ↗](https://www.nanbeiai.cc/)** | — |
-| 备用店 | **[store.nanbeiai.cc ↗](https://store.nanbeiai.cc/)** | 备用域名 [nanbei-ai.store](https://nanbei-ai.store/) |
-| 三店 | **[shop.nanbeiai.cc ↗](https://shop.nanbeiai.cc/)** | 原域名 [nanbei.ka8.ai](https://nanbei.ka8.ai/) |
+你好，我是**南北**。我做 AI Agent 开发，写工具教程，也经营南北 AI 店铺。
 
-我是南北（Nanbei），做 Agent 开发，关注 AI Agent（智能体）的实际应用，也在经营南北 AI 店铺。这里放店铺介绍和自己整理的工具教程。
+## 南北 AI 店铺
 
-### 店铺与服务
+<a href="https://www.nanbeiai.cc/"><picture>
+  <source media="(max-width: 700px)" srcset="./go-main-mobile.svg">
+  <img src="./go-main.svg" alt="进入主店 · www.nanbeiai.cc" width="100%">
+</picture></a>
 
-南北 AI 店铺提供 **AI 会员代充、代订阅**。如果想继续用自己的账号，可以先看商品是否支持原账号充值。
+<a href="https://store.nanbeiai.cc/"><picture>
+  <source media="(max-width: 700px)" srcset="./go-store-mobile.svg">
+  <img src="./go-store.svg" alt="进入备用店 · store.nanbeiai.cc" width="100%">
+</picture></a>
 
-- **备用店**可查看 ChatGPT Go、Plus、Pro 的充值方案，以及 Claude、Gemini 等工具的会员方案。
-- **三店**可查看 ChatGPT Go、Plus、Pro 的自助充值方案，部分商品通过卡密或充值链接交付。
+<a href="https://shop.nanbeiai.cc/"><picture>
+  <source media="(max-width: 700px)" srcset="./go-shop-mobile.svg">
+  <img src="./go-shop.svg" alt="进入三店 · shop.nanbeiai.cc" width="100%">
+</picture></a>
 
-下单前请核对账号地区、订阅时长、交付方式和售后范围。同一会员在不同店铺可能有不同规格。
+**备用店**　[备用域名](https://nanbei-ai.store/) · [查单](https://nanbei-ai.store/user/index/query) · [帮助](https://nanbei-ai.store/user/help/index)<br>
+**三店**　　[原域名](https://nanbei.ka8.ai/) · [查单](https://nanbei.ka8.ai/me/orders)
 
-查询订单请回到下单的店铺。
+<details>
+<summary><strong>会员代充与代订阅须知</strong></summary>
 
-[备用店订单](https://nanbei-ai.store/user/index/query) · [三店订单（原域名）](https://nanbei.ka8.ai/me/orders) · [备用店帮助中心](https://nanbei-ai.store/user/help/index)
+- **备用店**提供 ChatGPT Go、Plus、Pro 充值，以及 Claude、Gemini 等会员方案。备用域名是 [nanbei-ai.store](https://nanbei-ai.store/)。
+- **三店**提供 ChatGPT Go、Plus、Pro 自助充值，部分商品通过卡密或充值链接交付。原域名是 [nanbei.ka8.ai](https://nanbei.ka8.ai/)。
+
+想继续用自己的账号，请先确认商品支持原账号充值。下单前核对账号地区、订阅时长、交付方式和售后范围。查订单时请回到下单的店铺。
 
 [查看店铺介绍](https://github.com/dyp-0809/nanbei-ai-promotion) · [Gitee 镜像](https://gitee.com/zdhdyp/nanbei-ai-promotion)
 
-### 安装与使用
+</details>
 
-macOS / Windows 分开讲解，配有截图和流程图。第一次使用，先选自己的系统，再按步骤操作。
+## ChatGPT 安装与使用
 
-**[在线阅读教程 ↗](https://dyp-0809.github.io/chatgpt-install-guide/%E6%95%99%E7%A8%8B.html)** · [下载文件](https://github.com/dyp-0809/chatgpt-install-guide) · [Gitee 镜像](https://gitee.com/zdhdyp/ai-tools-guide)
+macOS 和 Windows 各有一份图文教程。安装时遇到问题，欢迎到教程仓库的 Issues 留言。
 
-<br>
-
-<sub>Agent 开发与工具使用记录，见下方项目。教程问题可在对应仓库的 Issues 中反馈。</sub>
+**[在线阅读 ↗](https://dyp-0809.github.io/chatgpt-install-guide/%E6%95%99%E7%A8%8B.html)** · [下载文件](https://github.com/dyp-0809/chatgpt-install-guide) · [Gitee 镜像](https://gitee.com/zdhdyp/ai-tools-guide)

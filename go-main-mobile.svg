@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="108" viewBox="0 0 600 108" role="img" aria-labelledby="title">
+<title id="title">进入主店 · www.nanbeiai.cc</title>
+<defs>
+  <clipPath id="frame"><rect width="600" height="108" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,PingFang SC,Microsoft YaHei,sans-serif">
+<rect width="600" height="108" fill="#d2ff40"/>
+<rect x="1" y="1" width="598" height="106" rx="19" stroke="#0b0d19" stroke-opacity="0.08" stroke-width="2" fill="none"/>
+<g transform="translate(28 41) skewX(-11) scale(0.52)" fill="#0b0d19" fill-rule="evenodd">
+ <path d="M0 10L10 0H34L42 8V38L32 48H8L0 40ZM14 12V36H28V12Z"/>
+ <path transform="translate(48)" d="M1 10L11 0H32V48H17V14L1 24Z"/>
+</g>
+<path d="M92 34l-9 40" stroke="#0b0d19" stroke-width="2" opacity=".45"/>
+<text x="106" y="67" font-size="34" fill="#0b0d19" font-weight="800">主店</text>
+<text x="225" y="65" font-family="SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="26" fill="#0b0d19" font-weight="700">www.nanbeiai.cc</text>
+
+<g transform="translate(550 54)">
+ <circle r="32" fill="#0b0d19"/>
+ <path d="M-11 11L11 -11M-9 -11H11V9" stroke="#d2ff40" stroke-width="5.5" fill="none" stroke-linecap="square"/>
+</g>
+</g>
+</svg>
