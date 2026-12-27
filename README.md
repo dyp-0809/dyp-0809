@@ -1,17 +1,19 @@
 <p><picture>
-  <source media="(max-width: 850px)" srcset="./shop-profile-mobile.svg">
-  <img src="./shop-profile.svg" alt="南北 Nanbei · Agent 开发、工具教程与南北 AI 店铺" width="100%">
+  <source media="(max-width: 850px)" srcset="./card-dispenser/shop-profile-mobile.svg">
+  <img src="./card-dispenser/shop-profile.svg" alt="南北 Nanbei · Agent 开发、工具教程与南北 AI 店铺" width="100%">
 </picture></p>
 
 你好，我是**南北**。我做 AI Agent 开发，写工具教程，也经营南北 AI 店铺。
 
 ## 南北 AI 店铺
 
-<p><a href="https://www.nanbeiai.cc/"><picture><source media="(max-width: 850px)" srcset="./go-main-mobile.svg"><img src="./go-main.svg" alt="进入主店 · www.nanbeiai.cc" width="100%"></picture></a></p>
+<p><a href="https://www.nanbeiai.cc/"><picture><source media="(max-width: 850px)" srcset="./card-dispenser/go-main-mobile.svg"><img src="./card-dispenser/go-main.svg" alt="进入主店 · www.nanbeiai.cc" width="100%"></picture></a></p>
 
-<p><a href="https://store.nanbeiai.cc/"><picture><source media="(max-width: 850px)" srcset="./go-store-mobile.svg"><img src="./go-store.svg" alt="进入备用店 · store.nanbeiai.cc" width="100%"></picture></a></p>
+<p><a href="https://store.nanbeiai.cc/"><picture><source media="(max-width: 850px)" srcset="./card-dispenser/go-store-mobile.svg"><img src="./card-dispenser/go-store.svg" alt="进入备用店 · store.nanbeiai.cc" width="100%"></picture></a></p>
 
-<p><a href="https://shop.nanbeiai.cc/"><picture><source media="(max-width: 850px)" srcset="./go-shop-mobile.svg"><img src="./go-shop.svg" alt="进入三店 · shop.nanbeiai.cc" width="100%"></picture></a></p>
+<p><a href="https://shop.nanbeiai.cc/"><picture><source media="(max-width: 850px)" srcset="./card-dispenser/go-shop-mobile.svg"><img src="./card-dispenser/go-shop.svg" alt="进入三店 · shop.nanbeiai.cc" width="100%"></picture></a></p>
+
+店铺直达　**[主店](https://www.nanbeiai.cc/)** · **[备用店](https://store.nanbeiai.cc/)** · **[三店](https://shop.nanbeiai.cc/)**
 
 **备用店**　[备用域名](https://nanbei-ai.store/) · [查单](https://nanbei-ai.store/user/index/query) · [帮助](https://nanbei-ai.store/user/help/index)<br>
 **三店**　　[原域名](https://nanbei.ka8.ai/) · [查单](https://nanbei.ka8.ai/me/orders)

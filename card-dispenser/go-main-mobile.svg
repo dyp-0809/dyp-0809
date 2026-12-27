@@ -1,0 +1,28 @@
+<svg width="600" height="119" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 119" role="img" aria-label="主店 · www.nanbeiai.cc">
+<title>主店 · www.nanbeiai.cc</title>
+<rect x="3" y="3" width="594" height="113" rx="20" fill="#fff7d6" stroke="#073c45" stroke-width="4"/>
+<rect x="7" y="7" width="93" height="105" rx="15" fill="#ffbb2f" stroke="none" stroke-width="0"/>
+<g transform="translate(54 59.5) rotate(-11) scale(0.52)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<rect x="-66" y="-40" width="132" height="80" rx="11" fill="#ffbb2f" stroke="#073c45" stroke-width="4"/>
+<rect x="-65" y="-28" width="130" height="12" rx="0" fill="#073c45" stroke="none" stroke-width="0"/>
+<g transform="translate(-34 9) rotate(0) scale(1)">
+<g transform="translate(0 0) rotate(-5) scale(0.52)">
+<path d="M0 -35L11 -12L36 -9L18 8L23 34L0 21L-23 34L-18 8L-36 -9L-11 -12Z" fill="#fff6e5" stroke="#142b50" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-7 -4V3M7 -4V3" fill="none" stroke="#142b50" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<rect x="-4" y="1" width="54" height="6" rx="3" fill="#073c45" stroke="none" stroke-width="0"/>
+<rect x="-4" y="15" width="37" height="6" rx="3" fill="#073c45" stroke="none" stroke-width="0"/>
+</g>
+</g>
+<path d="M518 9L518 101" stroke="#073c45" stroke-width="2" stroke-dasharray="5 6"/>
+<g transform="translate(559 59.5) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="25" fill="#ffbb2f" stroke="#073c45" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(0.75)">
+<path d="M-12 12L12 -12M-9 -12H12V9" fill="none" stroke="#073c45" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<text x="115" y="72" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="900" fill="#073c45" >主店</text>
+<text x="227" y="69" font-family="Menlo,Consolas,monospace" font-size="26" font-weight="700" fill="#073c45" >www.nanbeiai.cc</text>
+</svg>
